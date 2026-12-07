@@ -1,0 +1,26 @@
+# Anime Streaming Website Template (HTML, CSS, JavaScript)
+
+> Free, responsive anime streaming website UI template (HTML, CSS, JavaScript, Bootstrap 4) with hero slider, anime details, video watch page, blog and login pages; a front-end demo deployed by Abdullah Malik at Fluxwright.
+
+This is a front-end template and portfolio showcase only: it does not host or stream anime. Titles, posters and the single short sample clip are placeholder content from the original Colorlib 'Anime' template (CC BY 3.0). Stack: HTML5, CSS3/Sass, Bootstrap 4, jQuery, Owl Carousel, Plyr video player, MixItUp, SlickNav. Nine static pages, no back end. Hosted on Cloudflare Workers.
+
+## Pages
+
+- [Anime streaming website template – home + FAQ](https://anime-streaming.fluxwright.co/): home page with hero slider, trending grids and FAQ
+- [Anime Categories Page Template (HTML/CSS)](https://anime-streaming.fluxwright.co/categories): Anime categories page from the anime streaming website template: filterable grid of anime cards with episode and view badges in HTML, CSS and jQuery.
+- [Anime Details Page Template (HTML/CSS)](https://anime-streaming.fluxwright.co/anime-details): Anime details page from the anime streaming website template: poster, synopsis, info table, ratings, reviews and sidebar in HTML, CSS and JS.
+- [Anime Watch Page + Video Player (HTML/JS)](https://anime-streaming.fluxwright.co/anime-watching): Anime watching page from the streaming website template: Plyr HTML5 video player, episode list and comment section in HTML, CSS and JavaScript.
+- [Anime Blog Page Template (HTML/CSS)](https://anime-streaming.fluxwright.co/blog): Blog page from the anime streaming website template: responsive grid of anime news posts in a dark theme, built with HTML, CSS and Bootstrap.
+- [Anime Blog Post Page Template (HTML/CSS)](https://anime-streaming.fluxwright.co/blog-details): Blog details page from the anime streaming website template: article layout with images, tags, author box and comment form in HTML, CSS and Bootstrap.
+- [Anime Website Login Page (HTML/CSS)](https://anime-streaming.fluxwright.co/login): Login page from the anime streaming website template: dark-theme sign-in form with social login buttons in HTML, CSS and Bootstrap. UI demo only.
+- [Anime Website Sign Up Page (HTML/CSS)](https://anime-streaming.fluxwright.co/signup): Sign-up page from the anime streaming website template: dark-theme registration form with social buttons in HTML, CSS and Bootstrap. UI demo only.
+
+## Source
+
+- [Source code on GitHub](https://github.com/MalikAbdullahhh/Anime-Streaming-Website)
+
+## About
+
+- Built by [Abdullah Malik](https://abdullahmalik.work), full-stack + AI developer and product designer ([GitHub](https://github.com/MalikAbdullahhh), [LinkedIn](https://www.linkedin.com/in/abdullahmalik7/))
+- Published by [Fluxwright](https://www.fluxwright.co), a digital studio for AI agents, automation, websites, web apps and mobile apps
+- Original design: [Anime template by Colorlib](https://colorlib.com/wp/template/anime/) (CC BY 3.0)

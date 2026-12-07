@@ -2340,3 +2340,19 @@ ol {
 		padding: 18px 20px 20px;
 	}
 }
+/*---------------------
+  About + FAQ (SEO)
+-----------------------*/
+.seo-about { padding: 0 0 80px; }
+.seo-about h1 { color: #ffffff; font-family: "Oswald", sans-serif; font-weight: 600; font-size: 32px; line-height: 42px; margin-bottom: 18px; }
+.seo-about h2 { color: #ffffff; font-family: "Oswald", sans-serif; font-weight: 600; font-size: 20px; line-height: 26px; text-transform: uppercase; padding-left: 20px; position: relative; margin: 36px 0 20px; }
+.seo-about h2:after { position: absolute; left: 0; top: -3px; height: 32px; width: 4px; background: #e53637; content: ""; }
+.seo-about p, .seo-about li { color: #b7b7b7; }
+.seo-about__lead { font-size: 17px; line-height: 28px; }
+.seo-about__list { padding-left: 18px; }
+.seo-about__list li { font-size: 15px; line-height: 28px; }
+.seo-about a { color: #e53637; }
+.seo-about a:hover { color: #ffffff; }
+.seo-faq__item { background: #070720; border-left: 4px solid #e53637; padding: 18px 22px 6px; margin-bottom: 14px; }
+.seo-faq__item h3 { color: #ffffff; font-family: "Oswald", sans-serif; font-weight: 500; font-size: 18px; line-height: 26px; margin-bottom: 8px; }
+.seo-about__note { font-size: 13px; margin-top: 24px; }
